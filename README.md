@@ -1,7 +1,7 @@
 # AEGIS
 
 Code of the paper *Automata-enhanced Heterogeneous Graph Neural Networks for Informed Trace Repair*. The base repair model is
-the HGNN of *Graph-based Event Log Repair* ([arXiv:2508.05145](https://arxiv.org/abs/2508.05145)).
+the HGNN of *Graph-based Event Log Repair* (https://link.springer.com/chapter/10.1007/978-3-032-28117-3_24).
 
 ## Requirements
 
